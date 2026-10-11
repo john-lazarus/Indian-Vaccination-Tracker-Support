@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Data and Account Deletion | Indian Vaccination Tracker</title>
+  <title>Data Deletion | Indian Vaccination Tracker</title>
   <meta name="description" content="Instructions for deleting data associated with Indian Vaccination Tracker.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -17,20 +17,22 @@
 
   <main id="main" class="document">
     <p class="eyebrow">User-controlled deletion</p>
-    <h1>Data and Account Deletion</h1>
-    <p class="lede">Indian Vaccination Tracker provides an in-app action for deleting the profile and its vaccination records.</p>
+    <h1>Data Deletion</h1>
+    <p class="lede">Indian Vaccination Tracker provides an in-app action for deleting the family's child profiles and vaccination records.</p>
 
-    <h2>Delete all app data</h2>
+    <h2>Delete all records</h2>
     <ol>
       <li>Open Indian Vaccination Tracker.</li>
-      <li>Open Settings, then Account.</li>
-      <li>Select Delete All Data.</li>
-      <li>Review the warning and confirm the deletion.</li>
+      <li>Open Settings and scroll to Delete all records.</li>
+      <li>Select Delete all records.</li>
+      <li>Review the warning and confirm with Delete.</li>
     </ol>
-    <p>The app deletes the local profile and, when iCloud is available, requests deletion of the associated record in the active iCloud account's private CloudKit database. If the operation is interrupted, reopen the app and use the offered cleanup retry.</p>
+    <p>This action deletes the family's local child profiles, vaccination records and unfinished setup, including the app's before-restore safety copies. With iCloud sync enabled, successful deletion first clears the vaccination record payload in the matching iCloud account's private CloudKit database and leaves a deletion marker. If cleanup fails, follow the message in the app and use Finish account cleanup if offered.</p>
+    <p>If setup is unfinished, return to the welcome screen and use Delete setup data or Delete setup and iCloud data when offered. Confirm with Delete.</p>
+    <p>Copies saved through Backup and export are yours to manage. Delete them separately in Files or wherever else you saved them. This action does not clear the app's separate support purchase history.</p>
 
     <h2>Turning off sync is different</h2>
-    <p>Turning off iCloud sync does not delete vaccination records. This prevents a sync change from destroying the family's records.</p>
+    <p>Turning off iCloud sync does not delete vaccination records. This prevents a sync change from destroying the family's records. To include iCloud records in deletion, leave sync enabled and use the same iCloud account.</p>
 
     <h2>If the app is unavailable</h2>
     <p>Email <a href="mailto:ronnie.lazarus.dev@gmail.com">ronnie.lazarus.dev@gmail.com</a> for guidance. Do not email vaccination records or child details. Because private CloudKit data belongs to the user's iCloud account, support cannot directly inspect or retrieve it.</p>
