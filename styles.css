@@ -37,19 +37,24 @@ h2 { margin-top: 2.3rem; font-size: clamp(1.35rem, 3vw, 1.8rem); }
 .lede { max-width: 68ch; color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.3rem); }
 .hero .lede { max-width: 58ch; }
 .made-badge img { display: block; height: 40px; width: auto; margin-bottom: 1.5rem; }
-.store-badge { display: inline-block; margin-top: 2rem; padding: 11px; margin-left: -11px; }
-.store-badge img { display: block; height: 44px; width: auto; }
+.hero .lede { margin-bottom: 0; }
+.store-badge { display: inline-block; margin-top: 18.4px; padding: 13.5px; margin-left: -13.5px; }  /* clear space = 1/4 badge height; art sits ~32px under the lede (half of round 1) */
+.store-badge img { display: block; height: 54px; width: auto; }
 .hero-photo { display: block; width: 100%; max-width: 440px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; justify-self: end; border-radius: 1.25rem; box-shadow: var(--shadow); }
 .button { display: inline-block; padding: .8rem 1.05rem; border-radius: .9rem; font-weight: 760; text-decoration: none; }
 .button.primary { color: #fff; background: var(--plum); }
 .button.primary:hover { color: #fff; background: var(--plum-dark); }
 .button.secondary { color: var(--plum); background: rgba(90, 41, 95, .09); }
-.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.feature-grid li, .notice, .link-list { padding: 1.4rem 1.5rem; border: 1px solid var(--line); border-radius: 1.25rem; background: color-mix(in srgb, var(--surface) 92%, transparent); box-shadow: 0 9px 30px rgba(74, 38, 77, .05); }
-.feature-grid { list-style: none; margin: 0; padding: 0; }
-.feature-grid li, .notice p { margin-bottom: 0; color: var(--muted); }
+.notice, .link-list { padding: 1.4rem 1.5rem; border: 1px solid var(--line); border-radius: 1.25rem; background: color-mix(in srgb, var(--surface) 92%, transparent); box-shadow: 0 9px 30px rgba(74, 38, 77, .05); }
+.points { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+.points li { padding: .25rem 1.75rem; border-left: 1px solid var(--line); color: var(--ink); }
+.points li:first-child { padding-left: 0; border-left: 0; }
+.points li:last-child { padding-right: 0; }
+.notice p { margin-bottom: 0; color: var(--muted); }
 .notice p:first-child { margin-top: 0; }
 .notice { margin: 1rem 0; border-left: 5px solid var(--marigold); }
+.home-notice { margin: 2.5rem 0 1rem; color: var(--muted); font-size: .9rem; }
+.home-notice p { margin: 0 0 .4rem; }
 .link-list { margin: 1rem 0 4rem; }
 .link-list h2 { margin-top: 0; }
 .link-list a { display: flex; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-top: 1px solid var(--line); font-weight: 720; text-decoration: none; }
@@ -68,7 +73,11 @@ footer p { margin: 0; }
   .hero { min-height: 0; grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem 0 4rem; }
   .made-badge img { height: 36px; }
   .hero-photo { max-width: none; justify-self: stretch; }
-  .feature-grid { grid-template-columns: 1fr; }
+  .store-badge { margin-top: 18.1px; padding: 12px; margin-left: -12px; }
+  .store-badge img { height: 48px; }
+  .points { grid-template-columns: 1fr; }
+  .points li, .points li:first-child, .points li:last-child { padding: 1rem 0; border-left: 0; border-top: 1px solid var(--line); }
+  .points li:first-child { border-top: 0; padding-top: 0; }
   .document { padding-top: 3rem; }
 }
 
