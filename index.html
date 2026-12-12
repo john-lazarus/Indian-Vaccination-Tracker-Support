@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Indian Vaccination Tracker</title>
-  <meta name="description" content="Product, privacy, support and deletion information for Indian Vaccination Tracker on iPhone.">
+  <meta name="description" content="Keep your child's vaccine card on your phone and know what's due next. No ads, no tracking, and your records stay yours.">
+  <meta name="apple-itunes-app" content="app-id=6795416850">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,37 +26,32 @@
 
   <main id="main">
     <section class="hero">
-      <div>
-        <p class="eyebrow">Private, parent-first vaccination records</p>
-        <h1>Keep a clear vaccination history for every child.</h1>
-        <p class="lede">Indian Vaccination Tracker helps families record vaccination visits and consult source-linked IAP-ACVIP and Government of India schedules on iPhone.</p>
-        <div class="actions">
-          <a class="button primary" href="privacy.html">Read the privacy policy</a>
-          <a class="button secondary" href="support.html">Get support</a>
-        </div>
+      <div class="hero-copy">
+        <picture class="made-badge">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/made-with-love-in-india-dark.svg">
+          <img src="assets/made-with-love-in-india-light.svg" alt="Made with love in India" width="240" height="42">
+        </picture>
+        <h1>Your child's vaccine card, on your phone.</h1>
+        <p class="lede">Know what's due next and get a reminder before the day. No ads, no tracking, no sign-up.</p>
+        <a class="store-badge" href="https://apps.apple.com/app/id6795416850">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/app-store-badge-white.svg">
+            <img src="assets/app-store-badge-black.svg" alt="Download on the App Store" width="120" height="40">
+          </picture>
+        </a>
       </div>
-      <img class="hero-icon" src="assets/app-icon.png" alt="Indian Vaccination Tracker app icon" width="220" height="220">
+      <img class="hero-photo" src="assets/photo-newborn-510.webp" srcset="assets/photo-newborn-400.webp 400w, assets/photo-newborn-510.webp 510w" sizes="(max-width: 760px) calc(100vw - 2rem), 440px" alt="A newborn's hand holding a parent's finger" width="510" height="638" fetchpriority="high">
     </section>
 
-    <section class="feature-grid" aria-label="Product principles">
-      <article>
-        <h2>Records stay private</h2>
-        <p>Use protected local storage, or optionally sync through the active iCloud account's private CloudKit database.</p>
-      </article>
-      <article>
-        <h2>Official schedules remain distinct</h2>
-        <p>IAP-ACVIP and Government schedules are presented as separate, versioned references with links to their published sources.</p>
-      </article>
-      <article>
-        <h2>You remain in control</h2>
-        <p>Records can be corrected and deleted. Choose local-only storage or optional private iCloud sync, and manage every child separately.</p>
-      </article>
-    </section>
+    <ul class="feature-grid points">
+      <li>Your records stay on your iPhone and in your own iCloud. We can't see them.</li>
+      <li>The schedules come from IAP and the Government of India.</li>
+      <li>Every feature is free.</li>
+    </ul>
 
     <section class="notice">
-      <h2>Important</h2>
-      <p>The app compares recorded doses and a child's age with the selected published reference schedule. These timing labels are not individualized eligibility, catch-up or clinical advice. A qualified paediatrician should confirm what is appropriate for the child.</p>
-      <p>Indian Vaccination Tracker is not affiliated with or endorsed by IAP, U-WIN or the Government of India.</p>
+      <p>The schedules come from IAP and the Government of India, and the app links to both. It keeps track and reminds you, but your paediatrician has the final word on what your child needs.</p>
+      <p>This app isn't connected to IAP, U-WIN or the Government of India.</p>
     </section>
 
     <section class="link-list" aria-labelledby="information-heading">
@@ -69,6 +65,7 @@
 
   <footer>
     <p>© 2026 John Lazarus. Indian Vaccination Tracker.</p>
+    <p>Photo: <a href="https://stocksnap.io/photo/baby-holdinghands-QRVD8NNHOU">Michal Jarmoluk on StockSnap</a> (CC0)</p>
     <p><a href="mailto:ronnie.lazarus.dev@gmail.com">ronnie.lazarus.dev@gmail.com</a></p>
   </footer>
 </body>
