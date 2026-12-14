@@ -16,31 +16,60 @@
   </header>
 
   <main id="main" class="document">
-    <p class="eyebrow">Effective 11 October 2026</p>
+    <p class="eyebrow">Effective 14 December 2026</p>
     <h1>Privacy Policy</h1>
-    <p class="lede">Indian Vaccination Tracker is designed to keep a family's vaccination records private and under the user's control.</p>
+    <p class="lede">Your child's records stay on your iPhone and in your own iCloud. Only you, and whoever you share with, can see them. We can't.</p>
+    <p>They're encrypted with the strongest protection Apple gives apps, and you can lock the app with Face ID if you like. You can export it all or delete it whenever you want, and it works without internet.</p>
+    <p><strong>For the techies:</strong></p>
+    <ul>
+      <li>Records and card photos are stored with iOS Data Protection's Complete class, the strictest one: AES-256, with keys tied to your passcode, unreadable while your iPhone is locked.</li>
+      <li>Sync goes through your private CloudKit database, encrypted in transit and on Apple's servers. The family record and the titles of card photos are CloudKit encrypted fields, and card photos are CloudKit assets. Turn on Advanced Data Protection and they are end-to-end encrypted. For a shared family, everyone in it needs Advanced Data Protection on (<a href="https://support.apple.com/en-us/102651">Apple's explanation</a>).</li>
+      <li>No servers of ours, no third-party SDKs, no analytics.</li>
+    </ul>
 
-    <h2>Information stored by the app</h2>
+    <h2>What the app keeps</h2>
     <p>The app may store a child's name, birth date, selected reference schedule, vaccination products or components, administration dates, approximate-date indicators and related record details entered by the user. This information is used only to provide the app's record-keeping and schedule-reference features. For optional support purchases, the app stores the transaction ID, product ID and purchase date separately from vaccination records.</p>
+    <p>You can also keep photos and files of the vaccination card and the U-WIN certificate with each child. Add them with Scan Card, Choose from Photos or Choose from Files.</p>
 
-    <h2>Local storage and iCloud</h2>
-    <p>In local-only mode, records remain in protected storage on the iPhone. When optional iCloud sync is enabled, records are stored in the active iCloud account's private CloudKit database. Private CloudKit records are governed by Apple's terms and privacy practices.</p>
-    <p>Restoring private CloudKit records requires access to the same iCloud account.</p>
+    <h2>On your iPhone and in your iCloud</h2>
+    <p>Records and card photos are kept on your iPhone, where they can't be read while it is locked. They are also kept in your own iCloud account, in its private CloudKit database. Apple's terms and privacy practices cover that database.</p>
+    <p>Getting your records back on a new iPhone needs the same iCloud account.</p>
 
     <h2>iCloud sync</h2>
-    <p>The app does not create a developer-managed account. Optional sync uses the active iCloud account on the device and does not request Apple profile information.</p>
+    <p>iCloud sync is on by default when your iPhone has an iCloud account. To turn it off, go to Settings &gt; iCloud Sync. The app does not create a developer-managed account. Sync uses the iCloud account on your iPhone and does not request Apple profile information.</p>
+
+    <h2>Sharing with another parent</h2>
+    <p>Whoever you share with sees the same records and photos, and can add and delete them. Photos and files sync to your iCloud and to everyone the family is shared with. Files the other parent adds count against the iCloud storage of the parent who owns the family.</p>
+
+    <h2>The widget</h2>
+    <p>The widget keeps a small summary on your iPhone: each child's first name, age labels such as "9-month vaccines" and their dates. It has no birth date, no visits and no photos. The Lock Screen widget shows only the child's initial. Delete All Records removes the summary.</p>
+    <p><strong>For the techies:</strong> the summary is stored with the "complete until first unlock" class, so the widget can update while your iPhone is locked.</p>
+
+    <h2>What the app asks your iPhone for</h2>
+    <ul>
+      <li>Camera: only when you tap Scan Card, to scan the vaccination card. The scan stays in the app.</li>
+      <li>Photos and Files: you pick a photo or a file, and the app sees only what you pick.</li>
+      <li>Calendar: Add to Calendar opens the system event editor. The app never reads your calendar.</li>
+      <li>Notifications: reminders for upcoming vaccines, made on your iPhone. No server sends them.</li>
+    </ul>
+
+    <h2>Older copy in iCloud</h2>
+    <p>Versions before 2.4 also kept a plain copy of the family in iCloud for phones still on version 2.2. Version 2.4 no longer updates that copy. It stays in your iCloud until you use Delete All Records.</p>
 
     <h2>Tracking, advertising and analytics</h2>
-    <p>The app does not track users across apps or websites, contain advertising or use a standalone analytics service.</p>
+    <p>The app does not track users across apps or websites, contain advertising or use a standalone analytics service. There is no account and no sign-up, and no third-party code. The app makes no network requests of its own. iCloud sync and the in-app browser for the official sources are done by iOS.</p>
+
+    <h2>Backup and export</h2>
+    <p>Backups and spreadsheets are saved to Files, at the place you choose. A backup can include the card photos. Keep copies private.</p>
 
     <h2>Retention and deletion</h2>
-    <p>Users can correct and delete individual records in the app. Use Settings &gt; Delete all records and confirm with Delete to delete the family's local child profiles and vaccination records. With iCloud sync enabled, successful deletion clears the vaccination record payload in the matching private CloudKit database and leaves a deletion marker. Turning off sync does not by itself delete vaccination records. Copies saved outside the app and the app's separate support purchase history are not cleared by this action. See <a href="data-deletion.html">Data deletion</a> for instructions.</p>
+    <p>Users can correct and delete individual records in the app. Use Settings &gt; Delete All Records and confirm with Delete to delete the family's child profiles, vaccination records and card photos from the iPhone and from iCloud. Successful deletion leaves a deletion marker in the matching private CloudKit database. It also removes the widget summary and the older copy in iCloud. Turning off sync does not by itself delete vaccination records. A calendar event made with Add to Calendar lives in your own calendar and stays there. Copies saved outside the app and the app's separate support purchase history are not cleared by this action. See <a href="data-deletion.html">Data deletion</a> for instructions.</p>
 
     <h2>Children's information</h2>
     <p>The app is intended for parents and guardians to maintain records. It is not designed for children to create accounts or provide information independently.</p>
 
     <h2>Security</h2>
-    <p>The app uses protected local storage, platform Keychain facilities for the iCloud account identifier and Apple's private CloudKit database when sync is enabled. No storage system can be guaranteed to be completely secure.</p>
+    <p>The app uses iOS Data Protection's Complete class on the iPhone, platform Keychain facilities for the iCloud account identifier and Apple's private CloudKit database when sync is enabled. No storage system can be guaranteed to be completely secure.</p>
 
     <h2>Changes</h2>
     <p>This policy may be updated when the app's features or data practices change. The effective date above identifies the current version.</p>
